@@ -203,7 +203,7 @@
 
 <header class="hero">
     <h1 id="hero-title">Política de Privacidad</h1>
-    <p id="hero-sub">CarolinaApp · Última actualización: Noviembre de 2026</p>
+    <p id="hero-sub">CarolinaApp · Última actualización: Diciembre de 2026</p>
 </header>
 
 <div class="container">
@@ -241,12 +241,14 @@
         <h2>2. Datos que recopilamos</h2>
         <ul>
             <li><strong>Cuenta de Google</strong> (Google Sign-In / Firebase Authentication): correo electrónico, nombre, foto de perfil y un identificador único (UID).</li>
-            <li><strong>Nombre de usuario</strong>: el que elijas; es visible para otros usuarios en el ranking semanal.</li>
-            <li><strong>Progreso de estudio</strong> (Firebase Firestore): simulacros, respuestas, puntajes, estadísticas por área, rachas, logros, notas de estudio, preguntas guardadas y tarjetas de repaso.</li>
+            <li><strong>Nombre de usuario</strong>: se genera al azar (por ejemplo, "Dr. K7M2QX"), no se basa en tu correo ni en tu nombre y puedes cambiarlo en Ajustes. Se guarda con tus estadísticas del ranking semanal; en el ranking la App muestra a los demás usuarios de forma anónima.</li>
+            <li><strong>Estadísticas de estudio</strong> (Firebase Firestore): promedio global y semanal, número de simulacros y examen objetivo, que alimentan el ranking semanal. Tus respuestas, notas de estudio, preguntas guardadas, tarjetas de repaso y el resto de tu progreso se guardan solo en tu dispositivo.</li>
+            <li><strong>Reportes de preguntas</strong>: si reportas un error en una pregunta, guardamos la pregunta, el motivo, el comentario opcional que escribas, tu identificador interno, el idioma y la versión de la App.</li>
             <li><strong>Suscripción</strong>: estado Free/Premium, identificador de la suscripción y su fecha de expiración (Google Play Billing). El pago lo procesa Google Play; no vemos tu tarjeta ni tus datos bancarios.</li>
             <li><strong>Preferencias</strong>: idioma, exámenes objetivo y recordatorios.</li>
-            <li><strong>Datos técnicos y de uso</strong> (Firebase Analytics y Crashlytics): modelo de dispositivo, versión de Android, registros de errores y eventos de uso.</li>
-            <li><strong>Identificador de publicidad</strong> (usuarios gratuitos, mediante AdMob).</li>
+            <li><strong>Datos técnicos y de uso</strong> (Firebase Analytics y Crashlytics): modelo de dispositivo, versión de Android, registros de errores, eventos de uso, identificadores de instalación y una ubicación aproximada (país o ciudad) derivada de tu dirección IP.</li>
+            <li><strong>Verificación de integridad</strong> (Firebase App Check con Google Play Integrity): un token generado por Google Play que confirma que la App y el dispositivo son auténticos.</li>
+            <li><strong>Identificador de publicidad y ubicación aproximada</strong> (usuarios gratuitos, mediante AdMob, que deriva la ubicación aproximada de tu dirección IP).</li>
         </ul>
     </div>
 
@@ -258,6 +260,7 @@
             <li>Gestionar y validar tu suscripción Premium.</li>
             <li>Mostrar anuncios a usuarios gratuitos (los Premium no ven anuncios).</li>
             <li>Detectar y corregir errores y mejorar la App con estadísticas de uso (interés legítimo).</li>
+            <li>Proteger el servicio contra abusos y fraude, por ejemplo verificando la integridad de la App (interés legítimo).</li>
             <li>Enviarte recordatorios de estudio si los activas (consentimiento).</li>
             <li>Atender tus solicitudes de soporte.</li>
         </ul>
@@ -271,13 +274,18 @@
             <tbody>
                 <tr>
                     <td><strong>Google Firebase</strong><br>(Authentication, Firestore, Crashlytics, Analytics)</td>
-                    <td>Autenticación, almacenamiento del progreso, reporte de errores y estadísticas de uso.</td>
+                    <td>Autenticación, almacenamiento de estadísticas y reportes, reporte de errores, estadísticas de uso y verificación de integridad (App Check).</td>
                     <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">firebase.google.com/support/privacy</a></td>
                 </tr>
                 <tr>
                     <td><strong>Google AdMob</strong></td>
                     <td>Anuncios para usuarios gratuitos.</td>
                     <td><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">support.google.com/admob</a></td>
+                </tr>
+                <tr>
+                    <td><strong>Google Play Integrity</strong></td>
+                    <td>Verificar que la App y el dispositivo son auténticos (usado por Firebase App Check).</td>
+                    <td><a href="https://developer.android.com/google/play/integrity/terms" target="_blank" rel="noopener noreferrer">developer.android.com/google/play/integrity</a></td>
                 </tr>
                 <tr>
                     <td><strong>Google Play (Billing)</strong></td>
@@ -294,7 +302,7 @@
         <ul>
             <li>Números de tarjeta ni datos financieros (los gestiona Google Play).</li>
             <li>Documento de identidad ni datos académicos oficiales.</li>
-            <li>Ubicación, contactos, mensajes, galería de fotos ni micrófono.</li>
+            <li>Ubicación precisa (GPS), contactos, mensajes, galería de fotos ni micrófono.</li>
             <li>Información médica personal.</li>
         </ul>
     </div>
@@ -379,12 +387,14 @@
         <h2>2. Dados que coletamos</h2>
         <ul>
             <li><strong>Conta Google</strong> (Google Sign-In / Firebase Authentication): e-mail, nome, foto de perfil e um identificador único (UID).</li>
-            <li><strong>Nome de usuário</strong>: o que você escolher; fica visível para outros usuários no ranking semanal.</li>
-            <li><strong>Progresso de estudo</strong> (Firebase Firestore): simulados, respostas, notas, estatísticas por área, sequências, conquistas, anotações de estudo, questões salvas e cartões de revisão.</li>
+            <li><strong>Nome de usuário</strong>: é gerado aleatoriamente (por exemplo, "Dr. K7M2QX"), não se baseia no seu e-mail nem no seu nome e você pode alterá-lo em Configurações. É salvo com suas estatísticas do ranking semanal; no ranking, o App mostra os demais usuários de forma anônima.</li>
+            <li><strong>Estatísticas de estudo</strong> (Firebase Firestore): média global e semanal, número de simulados e prova-alvo, que alimentam o ranking semanal. Suas respostas, anotações de estudo, questões salvas, cartões de revisão e o restante do seu progresso ficam salvos apenas no seu aparelho.</li>
+            <li><strong>Relatórios de questões</strong>: se você relatar um erro em uma questão, guardamos a questão, o motivo, o comentário opcional que você escrever, seu identificador interno, o idioma e a versão do App.</li>
             <li><strong>Assinatura</strong>: estado Free/Premium, identificador da assinatura e data de expiração (Google Play Billing). O pagamento é processado pelo Google Play; não vemos seu cartão nem seus dados bancários.</li>
             <li><strong>Preferências</strong>: idioma, provas-alvo e lembretes.</li>
-            <li><strong>Dados técnicos e de uso</strong> (Firebase Analytics e Crashlytics): modelo do dispositivo, versão do Android, registros de erros e eventos de uso.</li>
-            <li><strong>Identificador de publicidade</strong> (usuários gratuitos, via AdMob).</li>
+            <li><strong>Dados técnicos e de uso</strong> (Firebase Analytics e Crashlytics): modelo do dispositivo, versão do Android, registros de erros, eventos de uso, identificadores de instalação e uma localização aproximada (país ou cidade) derivada do seu endereço IP.</li>
+            <li><strong>Verificação de integridade</strong> (Firebase App Check com Google Play Integrity): um token gerado pelo Google Play que confirma que o App e o dispositivo são autênticos.</li>
+            <li><strong>Identificador de publicidade e localização aproximada</strong> (usuários gratuitos, via AdMob, que deriva a localização aproximada do seu endereço IP).</li>
         </ul>
     </div>
 
@@ -396,6 +406,7 @@
             <li>Gerenciar e validar sua assinatura Premium.</li>
             <li>Exibir anúncios para usuários gratuitos (usuários Premium não veem anúncios).</li>
             <li>Detectar e corrigir erros e melhorar o App com estatísticas de uso (legítimo interesse).</li>
+            <li>Proteger o serviço contra abusos e fraudes, por exemplo verificando a integridade do App (legítimo interesse).</li>
             <li>Enviar lembretes de estudo, se você os ativar (consentimento).</li>
             <li>Atender suas solicitações de suporte.</li>
         </ul>
@@ -409,13 +420,18 @@
             <tbody>
                 <tr>
                     <td><strong>Google Firebase</strong><br>(Authentication, Firestore, Crashlytics, Analytics)</td>
-                    <td>Autenticação, armazenamento do progresso, relatório de erros e estatísticas de uso.</td>
+                    <td>Autenticação, armazenamento de estatísticas e relatórios, relatório de erros, estatísticas de uso e verificação de integridade (App Check).</td>
                     <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">firebase.google.com/support/privacy</a></td>
                 </tr>
                 <tr>
                     <td><strong>Google AdMob</strong></td>
                     <td>Anúncios para usuários gratuitos.</td>
                     <td><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">support.google.com/admob</a></td>
+                </tr>
+                <tr>
+                    <td><strong>Google Play Integrity</strong></td>
+                    <td>Verificar que o App e o dispositivo são autênticos (usado pelo Firebase App Check).</td>
+                    <td><a href="https://developer.android.com/google/play/integrity/terms" target="_blank" rel="noopener noreferrer">developer.android.com/google/play/integrity</a></td>
                 </tr>
                 <tr>
                     <td><strong>Google Play (Billing)</strong></td>
@@ -432,7 +448,7 @@
         <ul>
             <li>Números de cartão nem dados financeiros (geridos pelo Google Play).</li>
             <li>Documento de identidade nem dados acadêmicos oficiais.</li>
-            <li>Localização, contatos, mensagens, galeria de fotos nem microfone.</li>
+            <li>Localização precisa (GPS), contatos, mensagens, galeria de fotos nem microfone.</li>
             <li>Informações médicas pessoais.</li>
         </ul>
     </div>
@@ -517,12 +533,14 @@
         <h2>2. Data we collect</h2>
         <ul>
             <li><strong>Google account</strong> (Google Sign-In / Firebase Authentication): email address, name, profile photo and a unique identifier (UID).</li>
-            <li><strong>Username</strong>: the one you choose; it is visible to other users in the weekly ranking.</li>
-            <li><strong>Study progress</strong> (Firebase Firestore): simulations, answers, scores, statistics by area, streaks, achievements, study notes, saved questions and review cards.</li>
+            <li><strong>Username</strong>: randomly generated (for example, "Dr. K7M2QX"), it is not based on your email or name and you can change it in Settings. It is stored with your weekly ranking statistics; in the ranking the App shows other users anonymously.</li>
+            <li><strong>Study statistics</strong> (Firebase Firestore): global and weekly average, number of mock exams and target exam, which feed the weekly ranking. Your answers, study notes, saved questions, review cards and the rest of your progress are stored only on your device.</li>
+            <li><strong>Question reports</strong>: if you report an error in a question, we store the question, the reason, the optional comment you write, your internal identifier, the language and the App version.</li>
             <li><strong>Subscription</strong>: Free/Premium status, subscription identifier and expiry date (Google Play Billing). Payment is processed by Google Play; we never see your card or bank details.</li>
             <li><strong>Preferences</strong>: language, target exams and reminders.</li>
-            <li><strong>Technical and usage data</strong> (Firebase Analytics and Crashlytics): device model, Android version, error logs and usage events.</li>
-            <li><strong>Advertising identifier</strong> (free users, through AdMob).</li>
+            <li><strong>Technical and usage data</strong> (Firebase Analytics and Crashlytics): device model, Android version, error logs, usage events, installation identifiers and an approximate location (country or city) derived from your IP address.</li>
+            <li><strong>Integrity verification</strong> (Firebase App Check with Google Play Integrity): a token generated by Google Play that confirms the App and the device are genuine.</li>
+            <li><strong>Advertising identifier and approximate location</strong> (free users, through AdMob, which derives approximate location from your IP address).</li>
         </ul>
     </div>
 
@@ -534,6 +552,7 @@
             <li>To manage and validate your Premium subscription.</li>
             <li>To show ads to free users (Premium users do not see ads).</li>
             <li>To detect and fix errors and improve the App with usage statistics (legitimate interest).</li>
+            <li>To protect the service against abuse and fraud, for example by verifying the App's integrity (legitimate interest).</li>
             <li>To send study reminders if you turn them on (consent).</li>
             <li>To answer your support requests.</li>
         </ul>
@@ -547,13 +566,18 @@
             <tbody>
                 <tr>
                     <td><strong>Google Firebase</strong><br>(Authentication, Firestore, Crashlytics, Analytics)</td>
-                    <td>Authentication, storing study progress, error reporting and usage statistics.</td>
+                    <td>Authentication, storing statistics and reports, error reporting, usage statistics and integrity verification (App Check).</td>
                     <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">firebase.google.com/support/privacy</a></td>
                 </tr>
                 <tr>
                     <td><strong>Google AdMob</strong></td>
                     <td>Ads for free users.</td>
                     <td><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">support.google.com/admob</a></td>
+                </tr>
+                <tr>
+                    <td><strong>Google Play Integrity</strong></td>
+                    <td>Verifying that the App and the device are genuine (used by Firebase App Check).</td>
+                    <td><a href="https://developer.android.com/google/play/integrity/terms" target="_blank" rel="noopener noreferrer">developer.android.com/google/play/integrity</a></td>
                 </tr>
                 <tr>
                     <td><strong>Google Play (Billing)</strong></td>
@@ -570,7 +594,7 @@
         <ul>
             <li>Card numbers or financial data (handled by Google Play).</li>
             <li>Government ID or official academic records.</li>
-            <li>Location, contacts, messages, photo gallery or microphone.</li>
+            <li>Precise (GPS) location, contacts, messages, photo gallery or microphone.</li>
             <li>Personal medical information.</li>
         </ul>
     </div>
@@ -637,9 +661,9 @@
 <script>
 (function () {
     var T = {
-        es: ["Política de Privacidad", "CarolinaApp · Última actualización: Noviembre de 2026"],
-        pt: ["Política de Privacidade", "CarolinaApp · Última atualização: Novembro de 2026"],
-        en: ["Privacy Policy", "CarolinaApp · Last updated: November 2026"]
+        es: ["Política de Privacidad", "CarolinaApp · Última actualización: Diciembre de 2026"],
+        pt: ["Política de Privacidade", "CarolinaApp · Última atualização: Dezembro de 2026"],
+        en: ["Privacy Policy", "CarolinaApp · Last updated: December 2026"]
     };
     function show(l) {
         if (!T[l]) l = "es";
